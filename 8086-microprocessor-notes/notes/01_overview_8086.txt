@@ -1,0 +1,12 @@
+8086 Microprocessor Overview
+----------------------------
+
+- 16-bit microprocessor (data bus = 16 bits, address bus = 20 bits).
+- Can access up to 1 MB of memory (2^20 addresses).
+- Uses segmented memory (CS, DS, SS, ES segment registers).
+- Has general purpose registers: AX, BX, CX, DX.
+- Pointer/index registers: SP, BP, SI, DI.
+- Flags register: status flags (ZF, SF, CF, OF, etc.) and control flags.
+
+Purpose of this note:
+- Quick summary of key facts to revise before exams.
